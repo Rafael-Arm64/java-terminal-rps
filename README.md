@@ -42,7 +42,6 @@ YOU WON: 1 TIMES, TIED 1 TIMES & LOST 0 TIMES, WHAT A TRACK RECORD!
 
 ## Known quirks
 
-- `userWeapon` isn't reset between rounds, so typing an invalid weapon after round 1 prints `INVALID WEAPON!` and then scores the round with your previous pick anyway.
 - Typing `0` at the weapon prompt prints `INVALID WEAPON!` instead of quitting; `0` only exits at the continue/quit prompt.
-- Any non-zero integer continues at the end-of-round prompt, and non-numbers crash `input.nextInt()` with `InputMismatchException`.
+- Any non-zero integer continues at the end-of-round prompt, and typing a non-number crashes `input.nextInt()` with `InputMismatchException`.
 - Extra spaces around your weapon (like `"rock "`) count as invalid because input isn't trimmed.
