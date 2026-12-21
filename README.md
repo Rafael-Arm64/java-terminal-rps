@@ -42,7 +42,6 @@ YOU WON: 1 TIMES, TIED 1 TIMES & LOST 0 TIMES, WHAT A TRACK RECORD!
 
 ## Known quirks
 
-- `Math.random() * 4` can roll `0`, and the outcome checks only look for `1`, `2`, or `3` (so about 1 in 4 rounds skips the result and doesn't update the score).
 - `userWeapon` isn't reset between rounds, so typing an invalid weapon after round 1 prints `INVALID WEAPON!` and then scores the round with your previous pick anyway.
 - Typing `0` at the weapon prompt prints `INVALID WEAPON!` instead of quitting; `0` only exits at the continue/quit prompt.
 - Any non-zero integer continues at the end-of-round prompt, and non-numbers crash `input.nextInt()` with `InputMismatchException`.
