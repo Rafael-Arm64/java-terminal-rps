@@ -15,7 +15,8 @@ public class RPS{
 
 
         do {  
-            int op4 = (int)(Math.random()*4);
+            userWeapon = 0;
+            int op4 = (int)(Math.random()*3) + 1;
             if (op4 == 1) {
                 op4Weapon = "rock";
             } else if (op4 == 2) {
